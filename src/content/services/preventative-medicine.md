@@ -1,0 +1,11 @@
+---
+title: "preventative medicine"
+shortDescription: "As a practice, we focus on preventative medicine, health screenings, and helping our community find solutions to the health challenges they face."
+image: "https://res.cloudinary.com/dil14r8je/image/upload/v1768696603/auto-site-builder/magdi-wassef-test-v13/image_1.jpg"
+
+
+
+order: 1
+---
+
+Focus on preventative medicine as part of comprehensive patient care
